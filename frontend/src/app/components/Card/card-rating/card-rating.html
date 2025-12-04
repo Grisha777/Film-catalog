@@ -1,0 +1,6 @@
+<div [class]="ratingClass"
+  [class.high]="rating >= 8.0"
+  [class.medium]="rating >= 6.0 && rating < 8.0"
+  [class.low]="rating < 6.0">
+  {{ rating }}
+</div>

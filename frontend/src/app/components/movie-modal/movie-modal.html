@@ -1,0 +1,18 @@
+<div class="modal">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <button class="close-btn" (click)="onClose()">X</button>
+
+    <div class="modal-header">
+      <app-card-image [src]="movie.image" [alt]="movie.title" imageClass="modal-image"></app-card-image>
+      <div class="modal-text">
+        <app-card-title [title]="movie.title" titleClass="modal-title"></app-card-title>
+        <app-card-year [year]="movie.year" yearClass="modal-year"></app-card-year>
+        <app-card-genres [genres]="movie.genre" genresClass="modal-genres" tagClass="modal-genre-tag"></app-card-genres>
+        <div class="modal-description">
+          <p>{{ movie.description }}</p>
+        </div>
+        <app-card-rating [rating]="movie.rating" ratingClass="modal-rating"></app-card-rating>
+      </div>
+    </div>
+  </div>
+</div>

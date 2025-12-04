@@ -1,0 +1,28 @@
+<div class="container">
+  <header class="header">
+    <h1>Каталог фильмов</h1>
+    <app-search-bar (search)="onSearch($event)"></app-search-bar>
+  </header>
+
+  <main>
+    @if (isLoading) {
+      <div class="loading">Загрузка...</div>
+    } @else {
+      <div class="movies-grid">
+        @for (movie of filteredMovies; track movie.id) {
+          <app-movie-card [movie]="movie"
+            (viewDetails)="openMovieDetails(movie.id)">
+          </app-movie-card>
+        }
+      </div>
+    }
+
+    @if (showEmptyMessage) {
+      <div class="empty">Ничего не найдено</div>
+    }
+  </main>
+
+  @if (selectedMovie) {
+    <app-movie-modal [movie]="selectedMovie" (close)="closeModal()"></app-movie-modal>
+  }
+</div>

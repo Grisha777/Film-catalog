@@ -1,0 +1,5 @@
+<div class="search">
+  <input type="text" placeholder="Введите фильм" class="search-input"
+    [(ngModel)]="searchFilm" (keyup.enter)="onSearch()">
+  <button (click)="onSearch()" class="search-button">Найти</button>
+</div>

@@ -1,0 +1,21 @@
+.movie-rating,
+.modal-rating {
+  font-weight: bold;
+  font-size: 1.3em;
+
+  &.high {
+    color: green;
+  }
+
+  &.medium {
+    color: orange;
+  }
+
+  &.low {
+    color: red;
+  }
+}
+
+.modal-rating {
+  font-size: 1.7em;
+}

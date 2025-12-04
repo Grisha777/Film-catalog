@@ -1,0 +1,5 @@
+<div [class]="genresClass">
+  @for (genre of genres; track genre) {
+    <span [class]="tagClass">{{ genre }}</span>
+  }
+</div>

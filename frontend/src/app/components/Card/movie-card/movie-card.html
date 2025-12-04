@@ -1,0 +1,7 @@
+<div class="movie-card" (click)="onViewDetails()">
+  <app-card-image [src]="movie.image" [alt]="movie.title"></app-card-image>
+  <div class="movie-info">
+    <app-card-title [title]="movie.title"></app-card-title>
+    <app-card-year [year]="movie.year"></app-card-year>
+  </div>
+</div>
